@@ -1,0 +1,21 @@
+id,name,description,price,quantity
+e5fbdee8-a518-4d22-83ef-7b2abfc303f1,CSGO,"Counter Strike, Online PVP game",49.0,120
+e5fbdee8-a518-4d22-83ef-7b2abfc303f2,Valorant,Tactical shooter game,2.0,200
+e5fbdee8-a518-4d22-83ef-7b2abfc303f3,Fortnite,Battle Royale game,2.0,150
+e5fbdee8-a518-4d22-83ef-7b2abfc303f4,Overwatch,Team-based shooter game,20.0,80
+e5fbdee8-a518-4d22-83ef-7b2abfc303f5,League of Legends,MOBA game,0.0,300
+e5fbdee8-a518-4d22-83ef-7b2abfc303f6,Apex Legends,Battle Royale game,0.0,100
+e5fbdee8-a518-4d22-83ef-7b2abfc303f7,Call of Duty,First-person shooter game,60.0,50
+e5fbdee8-a518-4d22-83ef-7b2abfc303f8,World of Warcraft,MMORPG game,15.0,70
+e5fbdee8-a518-4d22-83ef-7b2abfc303f9,The Witcher 3,Action RPG game,30.0,40
+e5fbdee8-a518-4d22-83ef-7b2abfc303f10,Red Dead Redemption 2,Action-adventure game,60.0,30
+e5fbdee8-a518-4d22-83ef-7b2abfc303f11,Dark Souls III,Action RPG game,50.0,20
+e5fbdee8-a518-4d22-83ef-7b2abfc303f12,The Legend of Zelda: Breath of the Wild,Action-adventure game,60.0,25
+e5fbdee8-a518-4d22-83ef-7b2abfc303f13,Super Mario Odyssey,Platform game,50.0,35
+e5fbdee8-a518-4d22-83ef-7b2abfc303f14,Animal Crossing: New Horizons,Social simulation game,60.0,45
+e5fbdee8-a518-4d22-83ef-7b2abfc303f15,Minecraft,Sandbox game,30.0,500
+e5fbdee8-a518-4d22-83ef-7b2abfc303f16,Grand Theft Auto V,Action-adventure game,30.0,60
+e5fbdee8-a518-4d22-83ef-7b2abfc303f17,Grand Theft Auto VI,Action-adventure game,30.0,60
+e5fbdee8-a518-4d22-83ef-7b2abfc303f18,The Sims 4,Life simulation game,40.0,80
+e5fbdee8-a518-4d22-83ef-7b2abfc303f19,Stardew Valley,Farming simulation game,15.0,100
+e5fbdee8-a518-4d22-83ef-7b2abfc303f20,Among Us,Online multiplayer social deduction game,5.0,200
