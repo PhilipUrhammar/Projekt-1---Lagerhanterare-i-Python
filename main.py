@@ -1,6 +1,6 @@
 
 """
-main.py: Spel lagring
+main.py: Lagedit 1.0 - Lagerhanteringsprogram
 
 __author__  = "Philip urhammar"
 __version__ = "1.0.0"
@@ -54,13 +54,13 @@ def draw_header(window, title):
     add_text(window, 0, 1, title, curses.color_pair(3))
 
     instructions = (
-        "[UPP]/[NER] Navigera  [ENTER] Välj  "
-        "[N] Ny produkt  [S] Spara  [ESC] Avsluta"
+        "[UPP]/[NER] Navigera   [ENTER] Välj   "
+        "[N] Ny produkt   [S] Spara   [ESC] Avsluta"
     )
 
     if width > 100:
         add_text(
-            window, 0, width - len(instructions) - 4,
+            window, 0, width - len(instructions) - 5,
             instructions, curses.color_pair(1)
         )
     else:
@@ -97,10 +97,9 @@ def draw_inventory(window, products, selected):
     price_x = description_x + description_width + 2
     quantity_x = price_x + price_width + 2
 
-    add_text(window, 4, 1, "#", curses.color_pair(3))
+    add_text(window, 4, 1, "▢", curses.color_pair(3))
     add_text(window, 4, name_x, "NAMN", curses.color_pair(3))
-    add_text(
-        window, 4, description_x,
+    add_text(window, 4, description_x,
         "BESKRIVNING", curses.color_pair(3)
     )
     add_text(window, 4, price_x, "PRIS", curses.color_pair(3))
@@ -488,7 +487,7 @@ def main(window):
         elif key == 27:
             if inventory.save_inventory(products):
                 break
-
+    
             show_message(
                 window, "Kunde inte spara lagret.", 4
             )

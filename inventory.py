@@ -1,12 +1,3 @@
-
-"""
-inventory.py: Hanterar produkter och CSV-databasen.
-
-__author__  = "Förnamn Efternamn"
-__version__ = "1.0.0"
-__email__   = "förnamn.efternamn@elev.ga.ntig.se"
-"""
-
 import csv
 import uuid
 import os
@@ -18,12 +9,13 @@ DATABASE_FILE = os.path.join(
     "inventory.csv"
 )
 
+
 # Kolumner i CSV-filen
 FIELDNAMES = ["id", "name", "description", "price", "quantity"]
 
 
 def load_inventory():
-    """Laddar alla produkter från CSV-filen."""
+    "Laddar alla produkter från CSV-filen."
 
     products = []
 
@@ -82,7 +74,7 @@ def save_inventory(products):
 
 
 def add_product(products, name, description, price, quantity):
-    """Skapar en ny produkt och lägger till den i lagret."""
+    "Skapar en ny produkt och lägger till den i lagret."
 
     product = {
         "id": str(uuid.uuid4()),
@@ -98,7 +90,7 @@ def add_product(products, name, description, price, quantity):
 
 
 def edit_product(product, name, description, price, quantity):
-    """Uppdaterar informationen om en produkt."""
+    "Uppdaterar informationen om en produkt."
 
     product["name"] = name
     product["description"] = description
@@ -107,14 +99,14 @@ def edit_product(product, name, description, price, quantity):
 
 
 def delete_product(products, product):
-    """Tar bort en produkt från lagret."""
+    "Tar bort en produkt från lagret."
 
     if product in products:
         products.remove(product)
 
 
 def get_statistics(products):
-    """Räknar ut statistik om lagret."""
+    "Räknar ut statistik om lagret."
 
     if not products:
         return None
